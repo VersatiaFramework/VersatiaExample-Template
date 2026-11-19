@@ -37,6 +37,10 @@ the matching [VersatiaCatalog](https://versatia.dev/docs/getting-started/install
 so the build script writes `libs.versatia.api` and `alias(libs.plugins.ksp)` instead of version
 numbers.
 
+Coding assistants read [`AGENTS.md`](AGENTS.md), Claude Code through `CLAUDE.md`: the stack, the
+build, the rules and the documentation files written for assistants; see
+[Writing plugins with an AI assistant](https://versatia.dev/docs/getting-started/ai-assistants).
+
 ## Using this template
 
 1. Create the repository from this template, named `VersatiaExample-<Topic>-<Feature>`.
